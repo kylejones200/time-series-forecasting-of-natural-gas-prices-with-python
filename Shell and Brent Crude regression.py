@@ -48,8 +48,7 @@ def get_historical_price(symbol, key, from_date, to_date):
         df.set_index("date", inplace=True)
         df = df.sort_index()
         return df
-    else:
-        return None
+    return None
 
 
 def get_jsonparsed_data(url):

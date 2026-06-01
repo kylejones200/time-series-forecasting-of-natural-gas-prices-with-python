@@ -11,14 +11,7 @@ We start by importing the modules we will need. We are going to access the price
 
 We pull the data and save it as an CSV so we can use it later. Let's plot the data so we can see how the price has changed over time.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
