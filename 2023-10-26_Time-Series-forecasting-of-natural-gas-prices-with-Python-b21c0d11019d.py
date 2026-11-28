@@ -1,6 +1,7 @@
 import datetime
 import logging
 from math import sqrt
+from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -10,6 +11,8 @@ from scipy.stats import norm
 from sklearn.metrics import mean_squared_error
 from sklearn.model_selection import TimeSeriesSplit
 from statsmodels.tsa.arima.model import ARIMA
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 
 def data_must_be_formated_for_prophet(df) -> None:
