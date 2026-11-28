@@ -33,7 +33,7 @@ def fit_arima_model(df, forecast_df, logger) -> None:
     forecast_df.set_index("date", inplace=True)
     df["Source"] = "Actual"
     forecast_df["Source"] = "Forecast"
-    result = forecast_df.append(df[["adjClose", "Source"]], sort=False)
+    result = pd.concat([forecast_df, df[["adjClose", "Source"]]], sort=False)
     r = result.reset_index()
     r = pd.melt(r, id_vars=["Source", "date"])
     model = ARIMA(df["adjClose"], order=(5, 1, 0))
