@@ -6,6 +6,7 @@ import datetime
 import json
 import time
 from datetime import datetime, timedelta
+from pathlib import Path
 from urllib.request import urlopen
 
 import certifi
@@ -16,6 +17,8 @@ import seaborn as sns
 import statsmodels.api as sm
 import yfinance as yf
 from statsmodels.tsa.stattools import adfuller, grangercausalitytests
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 
 def check_stationarity(series, name):
