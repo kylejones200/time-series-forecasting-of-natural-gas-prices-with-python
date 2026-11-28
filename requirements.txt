@@ -140,8 +140,10 @@ scipy==1.17.1
     #   time-series-forecasting-of-natural-gas-prices-with
 seaborn==0.13.2
     # via time-series-forecasting-of-natural-gas-prices-with
-setuptools==82.0.1
-    # via investpy
+setuptools==80.10.2
+    # via
+    #   investpy
+    #   time-series-forecasting-of-natural-gas-prices-with
 six==1.17.0
     # via python-dateutil
 soupsieve==2.8.3
